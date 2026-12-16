@@ -1,23 +1,23 @@
-# awuawu
-<img width="300" height="300" alt="Screenshot 2023-10-22 at 10 31 14 PM" src="https://github.com/CharlieChenyuZhang/awuawu/assets/22360911/cde9c965-580f-4219-bf4a-ceba6be72c28">
+# Awuawu • Teaching through a running game
 
-An Education game designed to teach CS and AI literacy. Inspired by https://trex-runner.com/
+A 3D runner turns an instruction-writing exercise into a visible game challenge. The first prompt asks a learner to describe a larger jump without using “high” or “higher”.
 
+## How it works
 
-# demo video
+Watch the [original demo](https://www.youtube.com/watch?v=P8WPoWpo8R4), then read [the entry point](src/index.js). Follow `createControlPanel`, `handleInput` and `update` to see how text input and movement share the scene.
 
-https://www.youtube.com/watch?v=P8WPoWpo8R4
+[Webpack](webpack.config.js) builds `src/index.js` into `docs/`. For a local code walkthrough, use the original Node 18 toolchain. Keep API keys out of client bundles. The historical feedback path needs a protected service for live use.
 
+## Local setup
 
-# how to run
-
-make sure you are in node v18.15.0
-
-add the OpenAI API key to the index.js file
-
-apiKey: <YOUR_KEY>,
-
+```sh
+npm ci && npm start
 ```
-npm ci
-npm start
-```
+
+## What you can inspect
+
+The runner and its prompt rules are present in the source. The recording documents an earlier build. No model feedback or learner evaluation was run.
+
+Local verification covered syntax in 3 JavaScript or TypeScript files. The command above is a setup path. A complete application build remains unverified.
+
+[Original demo notes at the original revision](https://github.com/thechenyuzhang/awuawu/blob/296b99fe73e5fe02770723d1e2722140572053d3/README.md)
